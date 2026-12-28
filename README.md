@@ -1,10 +1,10 @@
 <div align="center">
 <a href="https://varen.work/">
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/carbon-lab/hero-mobile-static.svg">
-  <source media="(max-width: 600px)" srcset="assets/carbon-lab/hero-mobile-motion.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/carbon-lab/hero-desktop-static.svg">
-  <img src="assets/carbon-lab/hero-desktop-motion.svg" width="960" alt="Altaf Husain. Founder of VAREN, AI and software product builder. Engineer with purpose.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/carbon-refined/hero-mobile-static.svg">
+  <source media="(max-width: 600px)" srcset="assets/carbon-refined/hero-mobile-motion.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/carbon-refined/hero-desktop-static.svg">
+  <img src="assets/carbon-refined/hero-desktop-motion.svg" width="960" alt="Altaf Husain. Founder of VAREN, AI and software product builder. Engineer with purpose.">
 </picture>
 </a>
 
@@ -15,19 +15,19 @@
 # Founder's Lab
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/carbon-lab/founder-vision-mobile-static.svg">
-  <source media="(max-width: 600px)" srcset="assets/carbon-lab/founder-vision-mobile-motion.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/carbon-lab/founder-vision-card-static.svg">
-  <img src="assets/carbon-lab/founder-vision-card-motion.svg" width="960" alt="I’m Altaf Husain, founder of VAREN. My vision is to turn ambitious ideas into intelligent, secure and meaningful technology.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/carbon-refined/founder-vision-mobile-static.svg">
+  <source media="(max-width: 600px)" srcset="assets/carbon-refined/founder-vision-mobile-motion.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/carbon-refined/founder-vision-card-static.svg">
+  <img src="assets/carbon-refined/founder-vision-card-motion.svg" width="960" alt="I’m Altaf Husain, founder of VAREN. My vision is to turn ambitious ideas into intelligent, secure and meaningful technology.">
 </picture>
 
 ## Inside the lab
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/carbon-lab/scene-mobile-static.svg">
-  <source media="(max-width: 600px)" srcset="assets/carbon-lab/scene-mobile-motion.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/carbon-lab/scene-desktop-static.svg">
-  <img src="assets/carbon-lab/scene-desktop-motion.svg" width="960" alt="VAREN engineering lab illustration.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/carbon-refined/scene-mobile-static.svg">
+  <source media="(max-width: 600px)" srcset="assets/carbon-refined/scene-mobile-motion.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/carbon-refined/scene-desktop-static.svg">
+  <img src="assets/carbon-refined/scene-desktop-motion.svg" width="960" alt="VAREN engineering lab illustration.">
 </picture>
 
 ## Systems map
