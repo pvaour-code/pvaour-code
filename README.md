@@ -15,13 +15,11 @@
 # Founder's Lab
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/editorial-lab/founder-mobile-static.svg">
-  <source media="(max-width: 600px)" srcset="assets/editorial-lab/founder-mobile-motion.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/editorial-lab/founder-card-static.svg">
-  <img src="assets/editorial-lab/founder-card-motion.svg" width="960" alt="The mind behind VAREN: AI, software, security and innovation.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/editorial-lab/founder-vision-mobile-static.svg">
+  <source media="(max-width: 600px)" srcset="assets/editorial-lab/founder-vision-mobile-motion.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/editorial-lab/founder-vision-card-static.svg">
+  <img src="assets/editorial-lab/founder-vision-card-motion.svg" width="960" alt="I’m Altaf Husain, founder of VAREN. My vision is to turn ambitious ideas into intelligent, secure and meaningful technology.">
 </picture>
-
-I’m Altaf Husain, founder of VAREN. My vision is to turn ambitious ideas into intelligent, secure and meaningful technology.
 
 ## Inside the lab
 
