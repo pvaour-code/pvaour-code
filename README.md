@@ -1,10 +1,10 @@
 <div align="center">
 <a href="https://varen.work/">
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aurora-lab/hero-mobile-static.svg">
-  <source media="(max-width: 600px)" srcset="assets/aurora-lab/hero-mobile-motion.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aurora-lab/hero-desktop-static.svg">
-  <img src="assets/aurora-lab/hero-desktop-motion.svg" width="960" alt="Altaf Husain. Founder of VAREN, AI and software product builder. Engineer with purpose.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/carbon-lab/hero-mobile-static.svg">
+  <source media="(max-width: 600px)" srcset="assets/carbon-lab/hero-mobile-motion.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/carbon-lab/hero-desktop-static.svg">
+  <img src="assets/carbon-lab/hero-desktop-motion.svg" width="960" alt="Altaf Husain. Founder of VAREN, AI and software product builder. Engineer with purpose.">
 </picture>
 </a>
 
@@ -15,64 +15,64 @@
 # Founder's Lab
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aurora-lab/founder-vision-mobile-static.svg">
-  <source media="(max-width: 600px)" srcset="assets/aurora-lab/founder-vision-mobile-motion.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aurora-lab/founder-vision-card-static.svg">
-  <img src="assets/aurora-lab/founder-vision-card-motion.svg" width="960" alt="I’m Altaf Husain, founder of VAREN. My vision is to turn ambitious ideas into intelligent, secure and meaningful technology.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/carbon-lab/founder-vision-mobile-static.svg">
+  <source media="(max-width: 600px)" srcset="assets/carbon-lab/founder-vision-mobile-motion.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/carbon-lab/founder-vision-card-static.svg">
+  <img src="assets/carbon-lab/founder-vision-card-motion.svg" width="960" alt="I’m Altaf Husain, founder of VAREN. My vision is to turn ambitious ideas into intelligent, secure and meaningful technology.">
 </picture>
 
 ## Inside the lab
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aurora-lab/scene-mobile-static.svg">
-  <source media="(max-width: 600px)" srcset="assets/aurora-lab/scene-mobile-motion.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aurora-lab/scene-desktop-static.svg">
-  <img src="assets/aurora-lab/scene-desktop-motion.svg" width="960" alt="VAREN engineering lab illustration.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/carbon-lab/scene-mobile-static.svg">
+  <source media="(max-width: 600px)" srcset="assets/carbon-lab/scene-mobile-motion.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/carbon-lab/scene-desktop-static.svg">
+  <img src="assets/carbon-lab/scene-desktop-motion.svg" width="960" alt="VAREN engineering lab illustration.">
 </picture>
 
 ## Systems map
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aurora-lab/systems-map-static.svg">
-  <img src="assets/aurora-lab/systems-map-motion.svg" width="830" alt="VAREN research map: AI, software, defensive security and device tools.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/carbon-lab/systems-map-static.svg">
+  <img src="assets/carbon-lab/systems-map-motion.svg" width="830" alt="VAREN research map: AI, software, defensive security and device tools.">
 </picture>
 
 ## Product lab
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aurora-lab/products-mobile-static.svg">
-  <source media="(max-width: 600px)" srcset="assets/aurora-lab/products-mobile-motion.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aurora-lab/products-desktop-static.svg">
-  <img src="assets/aurora-lab/products-desktop-motion.svg" width="960" alt="Research and development directions: VAREN AI (research), Secure Systems (research and learning), Web & Software (development), and Device Tools (prototyping).">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/carbon-lab/products-mobile-static.svg">
+  <source media="(max-width: 600px)" srcset="assets/carbon-lab/products-mobile-motion.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/carbon-lab/products-desktop-static.svg">
+  <img src="assets/carbon-lab/products-desktop-motion.svg" width="960" alt="Research and development directions: VAREN AI (research), Secure Systems (research and learning), Web & Software (development), and Device Tools (prototyping).">
 </picture>
 
 ## Engineering focus
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aurora-lab/capabilities-static.svg">
-  <img src="assets/aurora-lab/capabilities-motion.svg" width="830" alt="AI and automation; software systems; ethical hacking and defensive cybersecurity. Areas of active development and learning.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/carbon-lab/capabilities-static.svg">
+  <img src="assets/carbon-lab/capabilities-motion.svg" width="830" alt="AI and automation; software systems; ethical hacking and defensive cybersecurity. Areas of active development and learning.">
 </picture>
 
 ## Operating principles
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aurora-lab/terminal-static.svg">
-  <img src="assets/aurora-lab/terminal-motion.svg" width="830" alt="Research, build, secure and validate.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/carbon-lab/terminal-static.svg">
+  <img src="assets/carbon-lab/terminal-motion.svg" width="830" alt="Research, build, secure and validate.">
 </picture>
 
 ## Build protocol
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aurora-lab/process-static.svg">
-  <img src="assets/aurora-lab/process-motion.svg" width="830" alt="Discover a real problem, design the experience, build a useful prototype, validate the result.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/carbon-lab/process-static.svg">
+  <img src="assets/carbon-lab/process-motion.svg" width="830" alt="Discover a real problem, design the experience, build a useful prototype, validate the result.">
 </picture>
 
 ## Build journal
 
 <a href="https://github.com/pvaour-code#js-contribution-activity-description">
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aurora-lab/journal-static.svg">
-  <img src="assets/aurora-lab/journal-motion.svg" width="830" alt="GitHub contribution calendar.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/carbon-lab/journal-static.svg">
+  <img src="assets/carbon-lab/journal-motion.svg" width="830" alt="GitHub contribution calendar.">
 </picture>
 </a>
 
