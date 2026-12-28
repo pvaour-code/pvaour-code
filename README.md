@@ -1,72 +1,77 @@
 <div align="center">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/varen-founder-mobile.svg" />
-    <source media="(max-width: 600px)" srcset="assets/varen-founder-mobile-motion.svg" />
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/varen-founder-banner.svg" />
-    <img src="assets/varen-founder-motion.svg" width="960" alt="Altaf Husain — Founder of VAREN. AI product builder and growth strategist." />
-  </picture>
+<a href="https://varen.work/">
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/founder-lab/hero-mobile-static.svg">
+  <source media="(max-width: 600px)" srcset="assets/founder-lab/hero-mobile-motion.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/founder-lab/hero-desktop-static.svg">
+  <img src="assets/founder-lab/hero-desktop-motion.svg" width="960" alt="Altaf Husain. Founder of VAREN, AI product builder and growth strategist. Create with purpose.">
+</picture>
+</a>
+
+<strong><a href="https://varen.work/">VAREN</a></strong> · <a href="#product-lab">Product lab</a> · <a href="#build-protocol">Build protocol</a> · <a href="mailto:pvaour@gmail.com">Connect</a>
+
 </div>
 
-# Altaf Husain
+# Founder's Lab
 
-**Founder, VAREN · AI Product Builder · Growth Strategist**
+I’m Altaf Husain, founder of VAREN. I build at the intersection of creative intelligence, software and growth strategy.
 
-I build at the intersection of creative intelligence, software and business growth. My focus is turning ambitious ideas into useful systems that people can actually work with — from creative production to marketing workflows and intelligent business tools.
+The goal is straightforward: turn ambitious ideas into useful products through research, experimentation and real-world testing.
 
-I'm developing VAREN as a long-term product ecosystem, with a simple principle: start with a real problem, build a useful prototype, test the results, then improve.
-
-[VAREN website](https://varen.work/) · [Personal portfolio](https://altafhusain.netlify.app/) · [Public repositories](https://github.com/pvaour-code?tab=repositories) · [Get in touch](mailto:pvaour@gmail.com)
-
----
-
-## 01 / What I'm building
-
-| Product direction | Purpose | Stage |
-| --- | --- | --- |
-| **AI Video Editor** | AI-assisted, editable creative workflows for motion design and professional video production. | Prototype & workflow testing |
-| **Meta Ads Intelligence** | Connect creative decisions with campaign evidence and human-approved optimization. | Research & prototype |
-| **Web Systems & Client Growth** | Build fast, thoughtful digital experiences and connect them to business operations. | Development |
-| **Business Operations & CRM** | Organize leads, follow-ups, reporting and repeatable sales processes. | Prototype & workflow testing |
-
-## 02 / Exploring next
-
-- **Device workflows** — simpler, reliable ways to move work between mobile and desktop.
-- **Digital security** — practical account and device protection, with explicit authorization and privacy by design.
-- **Personal intelligence** — a system for learning, communication, goals and deliberate progress.
-
-These are product directions and experiments, not claims of finished or commercially available products. New work will earn its place here through demonstrable progress.
-
-## 03 / How I build
+## Product lab
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/varen-process-mobile.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/varen-process.svg" />
-  <img src="assets/varen-process-motion.svg" width="960" alt="Discover, design, build and validate, with feedback returning to discovery." />
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/founder-lab/products-mobile-static.svg">
+  <source media="(max-width: 600px)" srcset="assets/founder-lab/products-mobile-motion.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/founder-lab/products-desktop-static.svg">
+  <img src="assets/founder-lab/products-desktop-motion.svg" width="960" alt="Four product directions: AI Video Editor (prototype), Meta Ads Intelligence (research), Web Systems (development), and Business & CRM (workflow testing).">
 </picture>
 
-| Discover | Design | Build | Validate |
-| --- | --- | --- | --- |
-| Understand the problem and constraints. | Create a clear experience and technical plan. | Make the smallest useful working version. | Test against real workflows and record what still needs improvement. |
+**Current focus:** AI-assisted creative production and evidence-led Meta Ads intelligence.
 
-**Engineering priorities:** maintainability, usability, measurable performance, security and privacy. I prefer working proof over feature lists.
+<details>
+<summary><strong>Other directions I’m exploring</strong></summary>
 
----
+- Device workflows that make moving between phone and desktop simpler.
+- Practical account and device security with privacy and explicit authorization.
+- Personal intelligence for learning and deliberate progress.
 
-## 04 / Tools & disciplines
+These are research and development directions. Detailed plans, unreleased implementation and client information remain private.
+</details>
 
-| Creative systems | Product development | Growth |
-| --- | --- | --- |
-| Premiere Pro, After Effects, DaVinci Resolve, Photoshop | Web development, AI-assisted engineering, workflow automation | Meta Ads, creative testing, analytics |
+## Capabilities
 
-## 05 / Build in public
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/founder-lab/capabilities-static.svg">
+  <img src="assets/founder-lab/capabilities-motion.svg" width="830" alt="Creative intelligence: motion design and visual direction; product building: web systems, prototyping, automation and QA; growth strategy: creative testing, analytics and CRM.">
+</picture>
 
-This profile is my evolving public workspace. I share selected work and product direction as projects mature. Detailed research, unreleased implementations and client information stay private. Public demos will be added only when ready to share.
+I bring a creative director's attention to detail into product design, and a growth strategist's focus on results into development.
 
-[Contribution activity](https://github.com/pvaour-code#js-contribution-activity-description) · [Repository history](https://github.com/pvaour-code/pvaour-code/commits/main/)
+## Build protocol
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/founder-lab/process-static.svg">
+  <img src="assets/founder-lab/process-motion.svg" width="830" alt="Discover a real problem, design the experience, build a useful prototype, validate the result.">
+</picture>
+
+## Build journal
+
+<a href="https://github.com/pvaour-code#js-contribution-activity-description">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/founder-lab/journal-static.svg">
+  <img src="assets/founder-lab/journal-motion.svg" width="830" alt="22 contributions in GitHub’s last-year view, snapshot 28 December 2026 before this redesign. Click to view current contribution activity.">
+</picture>
+</a>
+
+[Live contribution activity](https://github.com/pvaour-code#js-contribution-activity-description) · [Public repositories](https://github.com/pvaour-code?tab=repositories)
 
 ---
 
 <div align="center">
-  <strong>VAREN</strong><br/>
-  Creative intelligence. Useful systems. Measurable progress.
+
+**VAREN / ALTAF HUSAIN**
+
+[Official website](https://varen.work/) · [Personal portfolio](https://altafhusain.netlify.app/) · [Email](mailto:pvaour@gmail.com)
+
 </div>
