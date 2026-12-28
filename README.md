@@ -14,6 +14,13 @@
 
 # Founder's Lab
 
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/motion-lab/founder-mobile-static.svg">
+  <source media="(max-width: 600px)" srcset="assets/motion-lab/founder-mobile-motion.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion-lab/founder-card-static.svg">
+  <img src="assets/motion-lab/founder-card-motion.svg" width="960" alt="The mind behind VAREN: original illustrated founder portrait of Altaf Husain, exploring AI, software, security and innovation.">
+</picture>
+
 I’m Altaf Husain, founder of VAREN. My focus is building intelligent software, useful developer tools and systems that solve real problems.
 
 I treat this profile as an engineering journal: explore, design, implement, test, and improve. The destination is original technology, not just a collection of tools.
