@@ -33,7 +33,7 @@ def render(days,stamp,animated):
  '<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101B2C"/><stop offset="1" stop-color="#070B12"/></linearGradient></defs><rect x="1" y="1" width="698" height="336" rx="19" fill="url(#bg)" stroke="#314764" stroke-width="2"/>']
  def txt(x,y,s,size,color="#B9C8DF",weight=400):
   out.append(f'<text x="{x}" y="{y}" font-family="Arial,Helvetica,sans-serif" font-size="{size}" fill="{color}" font-weight="{weight}">{escape(str(s))}</text>')
- txt(34,44,'BUILD JOURNAL / PUBLIC DATA',20,'#38D9F5',700)
+ txt(34,44,'GITHUB ACTIVITY',20,'#38D9F5',700)
  txt(34,105,total,57,'#F1F5FF',700); txt(125,85,'Contributions',22,'#F1F5FF',700); txt(125,108,'Rolling year · GitHub',16)
  txt(505,95,active,41,'#85B5FF',700);txt(505,116,'Active days',16)
  for key,count in sorted(days.items()):
@@ -51,7 +51,7 @@ def render(days,stamp,animated):
    if week<51 and week-last_label>=4:
     txt(34+week*11.9,147,d.strftime('%b'),11); last_label=week
  out.append('<path d="M34 273H666" stroke="#334A66"/>')
- txt(34,301,'Snapshot: '+stamp,17,'#F1F5FF',700);txt(34,324,'Open GitHub activity for current totals. No private data.',15)
+ txt(34,301,'Snapshot: '+stamp,17,'#F1F5FF',700);
  out.append('</svg>');s=''.join(out);ET.fromstring(s);return s
 def main():
  if '--snapshot' in sys.argv:
@@ -60,7 +60,7 @@ def main():
   days.update({'2026-05-09':4,'2026-09-28':1,'2026-11-19':8,'2026-11-21':2,'2026-12-28':10})
   dest=pathlib.Path(__file__).parent/'out'; stamp='28 Dec 2026'
  else:
-  days=fetch('pvaour-code'); dest=pathlib.Path('assets/obsidian-lab'); stamp=dt.datetime.now(dt.timezone.utc).strftime('%d %b %Y')
+  days=fetch('pvaour-code'); dest=pathlib.Path('assets/editorial-lab'); stamp=dt.datetime.now(dt.timezone.utc).strftime('%d %b %Y')
  assert dest.is_dir()
  for m in (False,True):
   name='journal-motion.svg' if m else 'journal-static.svg'
