@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="assets/varen-founder-banner.svg" width="960" alt="Altaf Husain — Founder of VAREN. AI product builder and growth strategist." />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/varen-founder-banner.svg" />
+    <img src="assets/varen-founder-motion.svg" width="960" alt="Altaf Husain — Founder of VAREN. AI product builder and growth strategist." />
+  </picture>
 </div>
 
 # Altaf Husain
@@ -32,6 +35,11 @@ I'm developing VAREN as a long-term product ecosystem, with a simple principle: 
 These are product directions and experiments, not claims of finished or commercially available products. New work will earn its place here through demonstrable progress.
 
 ## 03 / How I build
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/varen-process.svg" />
+  <img src="assets/varen-process-motion.svg" width="960" alt="Discover, design, build and validate, with feedback returning to discovery." />
+</picture>
 
 | Discover | Design | Build | Validate |
 | --- | --- | --- | --- |
