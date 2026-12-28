@@ -18,6 +18,15 @@ I’m Altaf Husain, founder of VAREN. My focus is building intelligent software,
 
 I treat this profile as an engineering journal: explore, design, implement, test, and improve. The destination is original technology, not just a collection of tools.
 
+## Inside the lab
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/motion-lab/scene-mobile-static.svg">
+  <source media="(max-width: 600px)" srcset="assets/motion-lab/scene-mobile-motion.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion-lab/scene-desktop-static.svg">
+  <img src="assets/motion-lab/scene-desktop-motion.svg" width="960" alt="Original VAREN founder character at a conceptual AI engineering workstation with animated monitor signals.">
+</picture>
+
 ## Systems map
 
 <picture>
