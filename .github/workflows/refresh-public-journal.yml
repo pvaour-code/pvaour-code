@@ -1,0 +1,31 @@
+name: Refresh public contribution journal
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 5 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: public-contribution-journal
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'pvaour-code/pvaour-code'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Generate from GitHub contribution calendar
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/refresh_journal.py
+      - name: Commit only changed public journal SVGs
+        run: |
+          git add assets/motion-lab/journal-static.svg assets/motion-lab/journal-motion.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public contribution journal'
+          git push origin HEAD:main
