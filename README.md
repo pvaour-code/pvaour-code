@@ -21,7 +21,7 @@
   <img src="assets/editorial-lab/founder-card-motion.svg" width="960" alt="The mind behind VAREN: AI, software, security and innovation.">
 </picture>
 
-I build AI systems, software and developer tools with security and privacy by design.
+I’m Altaf Husain, founder of VAREN. My vision is to turn ambitious ideas into intelligent, secure and meaningful technology.
 
 ## Inside the lab
 
