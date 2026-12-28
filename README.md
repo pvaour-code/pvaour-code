@@ -1,5 +1,7 @@
 <div align="center">
   <picture>
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/varen-founder-mobile.svg" />
+    <source media="(max-width: 600px)" srcset="assets/varen-founder-mobile-motion.svg" />
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/varen-founder-banner.svg" />
     <img src="assets/varen-founder-motion.svg" width="960" alt="Altaf Husain — Founder of VAREN. AI product builder and growth strategist." />
   </picture>
@@ -13,7 +15,7 @@ I build at the intersection of creative intelligence, software and business grow
 
 I'm developing VAREN as a long-term product ecosystem, with a simple principle: start with a real problem, build a useful prototype, test the results, then improve.
 
-[Portfolio](https://altafhusain.netlify.app/) · [Public repositories](https://github.com/pvaour-code?tab=repositories) · [Get in touch](mailto:pvaour@gmail.com)
+[VAREN website](https://varen.work/) · [Personal portfolio](https://altafhusain.netlify.app/) · [Public repositories](https://github.com/pvaour-code?tab=repositories) · [Get in touch](mailto:pvaour@gmail.com)
 
 ---
 
@@ -37,6 +39,7 @@ These are product directions and experiments, not claims of finished or commerci
 ## 03 / How I build
 
 <picture>
+  <source media="(max-width: 600px)" srcset="assets/varen-process-mobile.svg" />
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/varen-process.svg" />
   <img src="assets/varen-process-motion.svg" width="960" alt="Discover, design, build and validate, with feedback returning to discovery." />
 </picture>
