@@ -1,10 +1,10 @@
 <div align="center">
 <a href="https://varen.work/">
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/founder-lab/hero-mobile-static.svg">
-  <source media="(max-width: 600px)" srcset="assets/founder-lab/hero-mobile-motion.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/founder-lab/hero-desktop-static.svg">
-  <img src="assets/founder-lab/hero-desktop-motion.svg" width="960" alt="Altaf Husain. Founder of VAREN, AI product builder and growth strategist. Create with purpose.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/engineering-lab/hero-mobile-static.svg">
+  <source media="(max-width: 600px)" srcset="assets/engineering-lab/hero-mobile-motion.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/engineering-lab/hero-desktop-static.svg">
+  <img src="assets/engineering-lab/hero-desktop-motion.svg" width="960" alt="Altaf Husain. Founder of VAREN, AI and software product builder. Engineer with purpose.">
 </picture>
 </a>
 
@@ -14,39 +14,40 @@
 
 # Founder's Lab
 
-I’m Altaf Husain, founder of VAREN. I build at the intersection of creative intelligence, software and growth strategy.
+I’m Altaf Husain, founder of VAREN. My focus is building intelligent software, useful developer tools and systems that solve real problems.
 
-The goal is straightforward: turn ambitious ideas into useful products through research, experimentation and real-world testing.
+I treat this profile as an engineering journal: explore, design, implement, test, and improve. The destination is original technology, not just a collection of tools.
 
 ## Product lab
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/founder-lab/products-mobile-static.svg">
-  <source media="(max-width: 600px)" srcset="assets/founder-lab/products-mobile-motion.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/founder-lab/products-desktop-static.svg">
-  <img src="assets/founder-lab/products-desktop-motion.svg" width="960" alt="Four product directions: AI Video Editor (prototype), Meta Ads Intelligence (research), Web Systems (development), and Business & CRM (workflow testing).">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/engineering-lab/products-mobile-static.svg">
+  <source media="(max-width: 600px)" srcset="assets/engineering-lab/products-mobile-motion.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/engineering-lab/products-desktop-static.svg">
+  <img src="assets/engineering-lab/products-desktop-motion.svg" width="960" alt="Research and development directions: VAREN AI (research), Secure Systems (research and learning), Web & Software (development), and Device Tools (prototyping).">
 </picture>
 
-**Current focus:** AI-assisted creative production and evidence-led Meta Ads intelligence.
+**Current focus:** intelligent agents, software architecture, cross-platform applications and reliable automation.
 
 <details>
-<summary><strong>Other directions I’m exploring</strong></summary>
+<summary><strong>Research horizons</strong></summary>
 
-- Device workflows that make moving between phone and desktop simpler.
-- Practical account and device security with privacy and explicit authorization.
-- Personal intelligence for learning and deliberate progress.
+- Human-centered AI and multi-agent systems.
+- Device connectivity, software utilities and experimental gadget concepts.
+- Privacy-first security, ethical hacking in authorized environments, and secure-by-design development.
+- Personal intelligence systems for learning and productivity.
 
 These are research and development directions. Detailed plans, unreleased implementation and client information remain private.
 </details>
 
-## Capabilities
+## Engineering focus
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/founder-lab/capabilities-static.svg">
-  <img src="assets/founder-lab/capabilities-motion.svg" width="830" alt="Creative intelligence: motion design and visual direction; product building: web systems, prototyping, automation and QA; growth strategy: creative testing, analytics and CRM.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/engineering-lab/capabilities-static.svg">
+  <img src="assets/engineering-lab/capabilities-motion.svg" width="830" alt="AI and automation; software systems; ethical hacking and defensive cybersecurity. Areas of active development and learning.">
 </picture>
 
-I bring a creative director's attention to detail into product design, and a growth strategist's focus on results into development.
+I value readable code, thoughtful interfaces, robust architecture, responsible security, and evidence from real tests. These areas reflect current work and learning, not claims of mastery.
 
 ## Build protocol
 
@@ -72,6 +73,6 @@ I bring a creative director's attention to detail into product design, and a gro
 
 **VAREN / ALTAF HUSAIN**
 
-[Official website](https://varen.work/) · [Personal portfolio](https://altafhusain.netlify.app/) · [Email](mailto:pvaour@gmail.com)
+[Official website](https://varen.work/) · [Email](mailto:pvaour@gmail.com)
 
 </div>
