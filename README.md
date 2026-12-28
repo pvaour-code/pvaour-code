@@ -1,14 +1,14 @@
 <div align="center">
 <a href="https://varen.work/">
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/engineering-lab/hero-mobile-static.svg">
-  <source media="(max-width: 600px)" srcset="assets/engineering-lab/hero-mobile-motion.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/engineering-lab/hero-desktop-static.svg">
-  <img src="assets/engineering-lab/hero-desktop-motion.svg" width="960" alt="Altaf Husain. Founder of VAREN, AI and software product builder. Engineer with purpose.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/motion-lab/hero-mobile-static.svg">
+  <source media="(max-width: 600px)" srcset="assets/motion-lab/hero-mobile-motion.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion-lab/hero-desktop-static.svg">
+  <img src="assets/motion-lab/hero-desktop-motion.svg" width="960" alt="Altaf Husain. Founder of VAREN, AI and software product builder. Engineer with purpose.">
 </picture>
 </a>
 
-<strong><a href="https://varen.work/">VAREN</a></strong> · <a href="#product-lab">Product lab</a> · <a href="#build-protocol">Build protocol</a> · <a href="mailto:pvaour@gmail.com">Connect</a>
+<strong><a href="https://varen.work/">VAREN</a></strong> · <a href="#systems-map">Systems map</a> · <a href="#product-lab">Product lab</a> · <a href="#build-protocol">Build protocol</a> · <a href="mailto:pvaour@gmail.com">Connect</a>
 
 </div>
 
@@ -18,13 +18,20 @@ I’m Altaf Husain, founder of VAREN. My focus is building intelligent software,
 
 I treat this profile as an engineering journal: explore, design, implement, test, and improve. The destination is original technology, not just a collection of tools.
 
+## Systems map
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion-lab/systems-map-static.svg">
+  <img src="assets/motion-lab/systems-map-motion.svg" width="830" alt="Conceptual map of VAREN research: AI, software, defensive security and device tools.">
+</picture>
+
 ## Product lab
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/engineering-lab/products-mobile-static.svg">
-  <source media="(max-width: 600px)" srcset="assets/engineering-lab/products-mobile-motion.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/engineering-lab/products-desktop-static.svg">
-  <img src="assets/engineering-lab/products-desktop-motion.svg" width="960" alt="Research and development directions: VAREN AI (research), Secure Systems (research and learning), Web & Software (development), and Device Tools (prototyping).">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/motion-lab/products-mobile-static.svg">
+  <source media="(max-width: 600px)" srcset="assets/motion-lab/products-mobile-motion.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion-lab/products-desktop-static.svg">
+  <img src="assets/motion-lab/products-desktop-motion.svg" width="960" alt="Research and development directions: VAREN AI (research), Secure Systems (research and learning), Web & Software (development), and Device Tools (prototyping).">
 </picture>
 
 **Current focus:** intelligent agents, software architecture, cross-platform applications and reliable automation.
@@ -43,25 +50,32 @@ These are research and development directions. Detailed plans, unreleased implem
 ## Engineering focus
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/engineering-lab/capabilities-static.svg">
-  <img src="assets/engineering-lab/capabilities-motion.svg" width="830" alt="AI and automation; software systems; ethical hacking and defensive cybersecurity. Areas of active development and learning.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion-lab/capabilities-static.svg">
+  <img src="assets/motion-lab/capabilities-motion.svg" width="830" alt="AI and automation; software systems; ethical hacking and defensive cybersecurity. Areas of active development and learning.">
 </picture>
 
 I value readable code, thoughtful interfaces, robust architecture, responsible security, and evidence from real tests. These areas reflect current work and learning, not claims of mastery.
 
+## Operating principles
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion-lab/terminal-static.svg">
+  <img src="assets/motion-lab/terminal-motion.svg" width="830" alt="Animated research, build, secure and validate principles. Not live command output.">
+</picture>
+
 ## Build protocol
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/founder-lab/process-static.svg">
-  <img src="assets/founder-lab/process-motion.svg" width="830" alt="Discover a real problem, design the experience, build a useful prototype, validate the result.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion-lab/process-static.svg">
+  <img src="assets/motion-lab/process-motion.svg" width="830" alt="Discover a real problem, design the experience, build a useful prototype, validate the result.">
 </picture>
 
 ## Build journal
 
 <a href="https://github.com/pvaour-code#js-contribution-activity-description">
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/founder-lab/journal-static.svg">
-  <img src="assets/founder-lab/journal-motion.svg" width="830" alt="22 contributions in GitHub’s last-year view, snapshot 28 December 2026 before this redesign. Click to view current contribution activity.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion-lab/journal-static.svg">
+  <img src="assets/motion-lab/journal-motion.svg" width="830" alt="Public contribution calendar snapshot; open GitHub to view current activity.">
 </picture>
 </a>
 
