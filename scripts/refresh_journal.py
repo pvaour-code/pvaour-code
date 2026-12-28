@@ -30,7 +30,7 @@ def render(days,stamp,animated):
  start=dt.date.fromisoformat(min(days)); end=dt.date.fromisoformat(max(days)); start-=dt.timedelta(days=(start.weekday()+1)%7)
  out=['<svg xmlns="http://www.w3.org/2000/svg" width="700" height="338" viewBox="0 0 700 338" role="img" aria-labelledby="title desc">',
  f'<title id="title">Public build journal</title><desc id="desc">{total} contributions across {active} active days, verified snapshot {escape(stamp)}.</desc>',
- '<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101B2C"/><stop offset="1" stop-color="#070B12"/></linearGradient></defs><rect x="1" y="1" width="698" height="336" rx="19" fill="url(#bg)" stroke="#314764" stroke-width="2"/>']
+ '<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0D111A"/><stop offset="1" stop-color="#050609"/></linearGradient></defs><rect x="1" y="1" width="698" height="336" rx="19" fill="url(#bg)" stroke="#314764" stroke-width="2"/>']
  def txt(x,y,s,size,color="#B9C8DF",weight=400):
   out.append(f'<text x="{x}" y="{y}" font-family="Arial,Helvetica,sans-serif" font-size="{size}" fill="{color}" font-weight="{weight}">{escape(str(s))}</text>')
  txt(34,44,'GITHUB ACTIVITY',20,'#38D9F5',700)
@@ -60,7 +60,7 @@ def main():
   days.update({'2026-05-09':4,'2026-09-28':1,'2026-11-19':8,'2026-11-21':2,'2026-12-28':10})
   dest=pathlib.Path(__file__).parent/'out'; stamp='28 Dec 2026'
  else:
-  days=fetch('pvaour-code'); dest=pathlib.Path('assets/editorial-lab'); stamp=dt.datetime.now(dt.timezone.utc).strftime('%d %b %Y')
+  days=fetch('pvaour-code'); dest=pathlib.Path('assets/aurora-lab'); stamp=dt.datetime.now(dt.timezone.utc).strftime('%d %b %Y')
  assert dest.is_dir()
  for m in (False,True):
   name='journal-motion.svg' if m else 'journal-static.svg'
